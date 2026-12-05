@@ -35,7 +35,7 @@ Integración con una API REST a través de un intermediario propio en Cloudflare
 `React` `Chart.js` `Cloudflare Workers` `Vitest` `GitHub Actions`\
 [En vivo](https://demobolsa-31.web.app/) · [Código](https://github.com/hrking31/Demo-Bolsa)
 
-**También:** 🏠 [Hogar inteligente](https://github.com/hrking31/EspHomeRey) (13 dispositivos con ESPHome) · ⌨️ [Visualizador del teclado Corne](https://corne-rey.web.app/) · [Todos los proyectos en mi portafolio →](https://hernandorey-31.web.app/proyectos)
+**También:** 🏠 [Hogar inteligente](https://github.com/hrking31/EspHomeRey) (13 dispositivos con ESPHome) · ⌨️ [Corne ZMK Visualizer](https://corne-rey.web.app/) · [Todos los proyectos en mi portafolio →](https://hernandorey-31.web.app/proyectos)
 
 ### 💻 Tecnologías
 

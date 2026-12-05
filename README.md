@@ -35,7 +35,7 @@ REST API integration through my own Cloudflare Workers proxy: caching, rate-limi
 `React` `Chart.js` `Cloudflare Workers` `Vitest` `GitHub Actions`\
 [Live](https://demobolsa-31.web.app/) · [Code](https://github.com/hrking31/Demo-Bolsa)
 
-**Also:** 🏠 [Smart home](https://github.com/hrking31/EspHomeRey) (13 ESPHome devices) · ⌨️ [Corne keymap visualizer](https://corne-rey.web.app/) · [All projects on my portfolio →](https://hernandorey-31.web.app/en/proyectos)
+**Also:** 🏠 [Smart home](https://github.com/hrking31/EspHomeRey) (13 ESPHome devices) · ⌨️ [Corne ZMK Visualizer](https://corne-rey.web.app/) · [All projects on my portfolio →](https://hernandorey-31.web.app/en/proyectos)
 
 ### 💻 Tech stack
 
