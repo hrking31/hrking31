@@ -33,7 +33,7 @@ Projects Bible verses, sermons and announcements on a TV, run from a separate co
 **📈 Demo Bolsa**\
 REST API integration through my own Cloudflare Workers proxy: caching, rate-limit control, error handling, 66 automated tests and CI with GitHub Actions.\
 `React` `Chart.js` `Cloudflare Workers` `Vitest` `GitHub Actions`\
-[Live](https://demobolsa-31.web.app/) · [Code](https://github.com/hrking31/Demo-Bolsa)
+[Live](https://demobolsa-31.web.app/) · [Code](https://github.com/hrking31/DemoBolsa)
 
 **Also:** 🏠 [Smart home](https://github.com/hrking31/EspHomeRey) (13 ESPHome devices) · ⌨️ [Corne ZMK Visualizer](https://corne-rey.web.app/) · [All projects on my portfolio →](https://hernandorey-31.web.app/en/proyectos)
 

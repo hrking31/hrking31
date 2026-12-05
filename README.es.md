@@ -33,7 +33,7 @@ Proyecta versículos, prédicas y anuncios en un televisor, manejado desde un pa
 **📈 Demo Bolsa**\
 Integración con una API REST a través de un intermediario propio en Cloudflare Workers: caché, control del límite de consultas, manejo de errores, 66 pruebas automatizadas e integración continua con GitHub Actions.\
 `React` `Chart.js` `Cloudflare Workers` `Vitest` `GitHub Actions`\
-[En vivo](https://demobolsa-31.web.app/) · [Código](https://github.com/hrking31/Demo-Bolsa)
+[En vivo](https://demobolsa-31.web.app/) · [Código](https://github.com/hrking31/DemoBolsa)
 
 **También:** 🏠 [Hogar inteligente](https://github.com/hrking31/EspHomeRey) (13 dispositivos con ESPHome) · ⌨️ [Corne ZMK Visualizer](https://corne-rey.web.app/) · [Todos los proyectos en mi portafolio →](https://hernandorey-31.web.app/proyectos)
 
