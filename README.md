@@ -18,7 +18,7 @@
 **🏪 Ferrequipos De La Costa** · *in production with a real client*\
 Online store with kiosk mode, quotes, billing statements and accounts receivable with WhatsApp reminders. Business logic in Cloud Functions, tested with Vitest.\
 `React` `Redux` `Material UI` `Firebase` `Cloud Functions` `Vitest` `PWA`\
-[Live site](https://ferrequiposdelacosta.com) · [**Try the public demo, no sign-up**](https://mi-negocio-30949.web.app) · [Code](https://github.com/hrking31/ferrequiposdelacosta)
+[Live site](https://ferrequiposdelacosta.com) · [**Try the public demo, no sign-up**](https://mi-negocio-30949.web.app) · [Code](https://github.com/hrking31/FerrequiposDeLaCosta)
 
 **📡 Alarma ITX** · *in production with a real client*\
 8 ESP32 sensors with custom firmware sending data to Firebase in real time, with live charts and automatic Telegram alerts when a reading goes out of range.\

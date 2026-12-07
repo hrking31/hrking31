@@ -18,7 +18,7 @@
 **🏪 Ferrequipos De La Costa** · *en producción con un cliente real*\
 Tienda en línea con modo kiosco, cotizaciones, cuentas de cobro y cartera con recordatorios por WhatsApp. Lógica de negocio en Cloud Functions, con pruebas en Vitest.\
 `React` `Redux` `Material UI` `Firebase` `Cloud Functions` `Vitest` `PWA`\
-[Sitio en vivo](https://ferrequiposdelacosta.com) · [**Prueba la demo pública, sin registro**](https://mi-negocio-30949.web.app) · [Código](https://github.com/hrking31/ferrequiposdelacosta)
+[Sitio en vivo](https://ferrequiposdelacosta.com) · [**Prueba la demo pública, sin registro**](https://mi-negocio-30949.web.app) · [Código](https://github.com/hrking31/FerrequiposDeLaCosta)
 
 **📡 Alarma ITX** · *en producción con un cliente real*\
 8 sensores ESP32 con firmware propio que envían datos a Firebase en tiempo real, con gráficas en vivo y alertas automáticas por Telegram cuando una lectura se sale de rango.\
