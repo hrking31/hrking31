@@ -8,12 +8,17 @@
 
 ### 👨🏻‍💻 Sobre mí
 
-- 🛠️ Construyo aplicaciones web y sistemas IoT que personas reales usan todos los días. **3 de ellos están en producción con clientes.**
+- 🛠️ Construyo aplicaciones web y sistemas IoT que personas reales usan todos los días. **2 de ellos están en producción con clientes.**
 - 💼 Desarrollador Full Stack freelance desde 2025: tiendas en línea, sistemas de cotizaciones y cobros, paneles y alertas en tiempo real.
 - 🎓 Ingeniero Electrónico (Politécnico de la Costa Atlántica, 2015) y egresado del bootcamp de Desarrollo Web Full Stack (Henry, 2023).
 - 🔌 Trabajo en ambos lados: desde el firmware del ESP32 hasta la aplicación web que muestra los datos.
 
 ### 🚀 Proyectos destacados
+
+**🚦 Chat de Tránsito IA** · *mi proyecto con inteligencia artificial*\
+Asistente conversacional que responde preguntas sobre el Código Nacional de Tránsito de Colombia (Ley 769 de 2002), calcula multas en pesos y muestra los artículos consultados. Funciona con Gemini.\
+`React` `TypeScript` `Gemini` `PostgreSQL` `PWA`\
+[En vivo](https://chat-transito.web.app) · [Código](https://github.com/hrking31/ChatDeTransitoIA)
 
 **🏪 Ferrequipos De La Costa** · *en producción con un cliente real*\
 Tienda en línea con modo kiosco, cotizaciones, cuentas de cobro y cartera con recordatorios por WhatsApp. Lógica de negocio en Cloud Functions, con pruebas en Vitest.\
@@ -23,9 +28,9 @@ Tienda en línea con modo kiosco, cotizaciones, cuentas de cobro y cartera con r
 **📡 Alarma ITX** · *en producción con un cliente real*\
 8 sensores ESP32 con firmware propio que envían datos a Firebase en tiempo real, con gráficas en vivo y alertas automáticas por Telegram cuando una lectura se sale de rango.\
 `React` `Tailwind CSS` `ESP32` `ESPHome` `Firebase` `Cloud Functions` `Recharts`\
-[En vivo](https://alarmas-itx.web.app/) · [Código](https://github.com/hrking31/alarmas_itx) · [Firmware](https://github.com/hrking31/EspHomeRey)
+[En vivo](https://alarmas-itx.web.app/) · [Código](https://github.com/hrking31/AlarmasITX) · [Firmware](https://github.com/hrking31/EspHomeRey)
 
-**⛪ VoxDei** · *en producción con un cliente real*\
+**⛪ VoxDei** · *en desarrollo*\
 Proyecta versículos, prédicas y anuncios en un televisor, manejado desde un panel de control aparte con inicio de sesión, usuarios y permisos.\
 `React` `Vite` `Tailwind CSS` `Firebase` `Framer Motion`\
 [En vivo](https://voxdei-ec499.web.app/) · [Código](https://github.com/hrking31/voxdei)

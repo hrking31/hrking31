@@ -8,12 +8,17 @@
 
 ### 👨🏻‍💻 About me
 
-- 🛠️ I build web apps and IoT systems that real people use every day. **3 of them are in production with clients.**
+- 🛠️ I build web apps and IoT systems that real people use every day. **2 of them are in production with clients.**
 - 💼 Freelance Full Stack Developer since 2025: online stores, quoting and billing systems, dashboards and real-time alerts.
 - 🎓 Electronics Engineer (Politécnico de la Costa Atlántica, 2015) and Full Stack Web Development graduate (Henry, 2023).
 - 🔌 I work on both sides: from ESP32 firmware to the web app that shows the data.
 
 ### 🚀 Featured projects
+
+**🚦 Chat de Tránsito IA** · *my AI project*\
+Conversational assistant that answers questions about Colombia's National Traffic Code (Law 769 of 2002), calculates fines in pesos and shows the articles it consulted. Powered by Gemini.\
+`React` `TypeScript` `Gemini` `PostgreSQL` `PWA`\
+[Live](https://chat-transito.web.app) · [Code](https://github.com/hrking31/ChatDeTransitoIA)
 
 **🏪 Ferrequipos De La Costa** · *in production with a real client*\
 Online store with kiosk mode, quotes, billing statements and accounts receivable with WhatsApp reminders. Business logic in Cloud Functions, tested with Vitest.\
@@ -23,9 +28,9 @@ Online store with kiosk mode, quotes, billing statements and accounts receivable
 **📡 Alarma ITX** · *in production with a real client*\
 8 ESP32 sensors with custom firmware sending data to Firebase in real time, with live charts and automatic Telegram alerts when a reading goes out of range.\
 `React` `Tailwind CSS` `ESP32` `ESPHome` `Firebase` `Cloud Functions` `Recharts`\
-[Live](https://alarmas-itx.web.app/) · [Code](https://github.com/hrking31/alarmas_itx) · [Firmware](https://github.com/hrking31/EspHomeRey)
+[Live](https://alarmas-itx.web.app/) · [Code](https://github.com/hrking31/AlarmasITX) · [Firmware](https://github.com/hrking31/EspHomeRey)
 
-**⛪ VoxDei** · *in production with a real client*\
+**⛪ VoxDei** · *in development*\
 Projects Bible verses, sermons and announcements on a TV, run from a separate control panel with sign-in, users and permissions.\
 `React` `Vite` `Tailwind CSS` `Firebase` `Framer Motion`\
 [Live](https://voxdei-ec499.web.app/) · [Code](https://github.com/hrking31/voxdei)
